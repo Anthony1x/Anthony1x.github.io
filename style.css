@@ -162,10 +162,6 @@ button:hover {
             color: var(--green);
         }
 
-        &.bluesky {
-            color: var(--sky);
-        }
-
         &.sheet {
             color: var(--sapphire);
         }
